@@ -1,0 +1,46 @@
+ /* Minimal extras to make it pretty, all in this one file */
+    :root {
+      --jigu-accent: #6f42c1;
+    }
+
+    .navbar-brand span {
+      color: var(--jigu-accent);
+      font-weight: 700;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, rgba(111, 66, 193, .1), rgba(13, 110, 253, .08));
+      padding: 6rem 0 5rem;
+    }
+
+    .hero .badge {
+      background: rgba(111, 66, 193, .15);
+      color: var(--jigu-accent);
+      border: 1px solid rgba(111, 66, 193, .25);
+    }
+
+    .feature-icon {
+      width: 56px;
+      height: 56px;
+      display: inline-grid;
+      place-items: center;
+      border-radius: 50%;
+      background: rgba(111, 66, 193, .1);
+    }
+
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 1rem 2rem rgba(0, 0, 0, .08);
+    }
+
+    .section-title .line {
+      width: 64px;
+      height: 4px;
+      border-radius: 999px;
+      background: var(--jigu-accent);
+      margin: .5rem auto 0;
+    }
+
+    footer a {
+      text-decoration: none;
+    }
